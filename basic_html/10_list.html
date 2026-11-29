@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/html.ico" type="image/x-icon">
+    <title>List</title>
+</head>
+<body>
+    <h2>Identifying list</h2>
+    <!--
+        Orderer list
+    -->
+    <h2>Orderer List</h2>
+    <h3>Numeric style</h3>
+    <ol>
+        <li>Element 1</li>
+        <li>Element 2</li>
+        <li>Element 3</li>
+        <li>Element 4</li>
+    </ol>
+    <!--
+        It may contain the "type" attribute, with numbering or letters.
+    -->
+    <h3>Letters style</h3>
+    <ol type="A">
+        <li>Element 1</li>
+        <li>Element 2</li>
+        <li>Element 3</li>
+        <li>Element 4</li>
+    </ol>
+    <!--
+        Or Roman numerals, etc.
+    -->
+    <h3>Roman style</h3>
+    <ol type="I">
+        <li>Element 1</li>
+        <li>Element 2</li>
+        <li>Element 3</li>
+        <li>Element 4</li>
+    </ol>
+    <!--
+        Numeration type: 1 - I - i - A - a
+    -->
+    <!--
+        Another element is the "star" attribute, which indicates with which item the list should begin.
+    -->
+    <h3>Start attribute</h3>
+    <ol start="7">
+        <li>Element 1</li>
+        <li>Element 2</li>
+        <li>Element 3</li>
+        <li>Element 4</li>
+    </ol>
+
+    <h2>Unordered List</h2>
+    <!--
+        Is similar to orderer list
+        Its "type" attribute are: disc, circle, square
+    -->
+    <ul type="circle">
+        <li>element</li>
+        <li>element</li>
+        <li>element</li>
+        <li>element</li>
+    </ul>
+    <h3>Nested List</h3>
+    <!--
+        List can be nested.
+    -->
+    <ol>
+        <li>Element 1
+            <ul>
+                <li>nested element</li>
+                <li>nested element</li>
+                <li>nested element</li>
+            </ul>
+        </li>
+        <li>Element 2</li>
+        <li>Element 3</li>
+        <li>Element 4</li>
+    </ol>
+    <h3>Definition List</h3>
+    <!--
+        They function like glossaries or dictionaries.    
+    DL, DT, DD
+    -->
+    <h4>Example:</h4>
+    <dl>
+        <dt>Adobe Photoshop</dt>
+        <dd>Adobe’s pixel-based image editing, photography, and graphic design software for desktop, web, and mobile devices</dd>
+    </dl>
+</body>
+</html>
