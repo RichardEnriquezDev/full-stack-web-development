@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/html.ico" type="image/x-icon">
+    <title>Tables</title>
+</head>
+    <!--
+        The attribute "table", defines the table container
+    -->
+<body>
+    <table border="1" width="300" cellspacing="3" cellpadding="5">
+        <caption>Dreams Team</caption> <!-- "caption" define the table title -->
+        <thead>
+            <tr>                 <!-- "tr" defines a table row -->
+                <th>Teams</th>
+                <th>Score</th>   <!-- "th" defines the headers cell -->
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Red</td>     <!-- "td" defines a standard data cell -->
+                <td>16</td>
+            </tr>
+            <tr>
+                <td>Blue</td>
+                <td>14</td>
+            </tr>
+            <tr>
+                <td>Green</td>
+                <td rowspan="2">8</td>
+            </tr>
+            <tr>
+                <td>withe</td>
+            </tr>
+        </tbody>
+
+        <tfoot>
+            <tr>
+                <td colspan="2">Standings after 6 matches</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>
