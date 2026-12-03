@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/html.ico" type="image/x-icon">
+    <title>Form elements</title>
+</head>
+<body>
+    <h2>HTML "input" element</h2>
+    <!--
+        One of the most used form elements is the <input> element.
+    -->
+    <form action="#" method="post">
+        Name:
+        <input type="text" name="user" size="15" maxlength="30"><br>
+        Password:
+        <input type="password" name="password" size="15" maxlength="10"><br><br>
+        <h2>HTML "textarea" Element</h2>
+        Comments: <br>  
+        <textarea name="Comments" cols="20" rows="4"></textarea>
+
+        <!-- The <textarea> element defines a multi-line input field (a text area) -->
+        <h2>Checkboxes</h2>
+        <!--
+            Checkboxes let a user select ZERO or MORE options of a limited number of choices.
+        -->
+        <h3>Music service:</h3>
+        <input type="checkbox" name="service" value="itunes"> Itunes <br>
+        <input type="checkbox" name="service" value="lastfm" checked> Last.fm <br>
+        <input type="checkbox" name="service" value="spotify"> Spotify <br>
+        <hr>
+        <h2>Input Type Radio</h2>
+        <!--
+            Radio buttons let a user select ONLY ONE of a limited number of choices
+        -->
+        <input type="radio" name="gender" value="masculine"> Masculine <br>
+        <input type="radio" name="gender" value="female"> Female <br>
+        <hr>
+        <h2>HTML "select" Element </h2>
+        <!--
+            The <select> element defines a drop-down list.
+            The <option> element defines an option that can be selected.
+            By default, the first item in the drop-down list is selected.
+        -->
+        <h3>Selection menu</h3>
+        <select name="device">
+            <option value="">Select a device</option>
+            <option value="ipod">Ipod</option>
+            <option value="radio">Radio</option>
+            <option value="computer">Computer</option>
+        </select>
+
+        <h3>Selection list</h3>
+        <select name="device" size="4" multiple>
+            <option value="">Select a device</option>
+            <option value="ipod">Ipod</option>
+            <option value="radio">Radio</option>
+            <option value="computer">Computer</option>
+        </select>
+        <hr>
+        <h2>HTML "label" Element</h2>
+        <!--
+            The <label> element is useful for screen-reader users, because the screen-reader will read out loud the label when the user focus on the input element.
+            The <label> element also help users who have difficulty clicking on very small regions (such as radio buttons or checkboxes) - because when the user clicks the text within the <label> element, it toggles the radio button/checkbox.
+        -->
+        <label for="age">Age:</label>
+        <input type="text" name="age">
+        <hr>
+        <h2>HTML "fieldset" Element</h2>
+        <!--
+            The <fieldset> element is used to group related data in a form.
+        -->
+        <fieldset>
+            <legend>Contact information</legend>
+            <label for="email">Email: </label>
+            <input type="text" name="email"> <br>
+            <label for="phone">Phone: </label>
+            <input type="text" name="Phone"> <br>
+        </fieldset>
+        <hr>
+        <h2>The Submit Button</h2>
+        <!--
+            The <input type="submit"> defines a button for submitting the form data to a form-handler.
+            The form-handler is typically a file on the server with a script for processing input data.
+        -->
+        <input type="submit" name="" value="inscription">
+
+    </form>
+</body>
+</html>
