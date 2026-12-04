@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/js.ico" type="image/x-icon">
+    <link rel="stylesheet" href="css/micss2.css">
+    <title>Variables</title>
+</head>
+<body>
+    <div class="content">
+        <div class="header">
+            <p class="logo">Course JavaScript</p>
+        </div>
+        <div class="contenido">
+            <div class="principal">
+                <h1>Play with variables</h1>
+                <script>
+                    let name=prompt("Please, enter your name:");
+                    let surname=prompt("And now your surname");
+                    let age=prompt("Enter your age: ")
+                    let minusAge=prompt("How many years do you want to take off your age?")
+                    age-=minusAge;
+
+                    document.write("<p>");
+                    document.write("Welcome " + name + " " + surname + ", " + age + " years old");
+                    document.write("</p>");
+                </script>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
