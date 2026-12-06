@@ -1,0 +1,80 @@
+/*
+    CSS Selectors
+*/
+/*
+    CSS selectors are used to "find" (or select) the HTML elements you want to style.
+*/
+
+    /* The universal selector (*) selects all HTML elements on the page.*/
+
+* {
+    text-align: center;
+    font-family: fantasy;
+}
+/*The CSS rule below will affect every HTML element on the page*/
+
+/*#############################################################*/
+
+    /*The CSS element Selector*/
+
+h2 {
+    color: black;
+}
+p {
+    color: brown;
+}
+/*The element selector selects HTML elements based on the element name.*/
+
+/*#############################################################*/
+
+    /*The CSS class Selector*/
+.uppercase {
+    text-transform: uppercase;
+    color: blue;
+}
+/* The class selector selects HTML elements with a specific class attribute. 
+   To select elements with a specific class, write a period (.) character, followed by the class name. */
+
+/*#############################################################*/
+
+    /* The CSS id Selector */
+#lowercase{
+    text-transform: lowercase;
+}
+/* The id selector uses the id attribute of an HTML element to select a specific element.
+   The id of an element is unique within a page, so the id selector is used to select one unique element!
+   To select an element with a specific id, write a hash (#) character, followed by the id of the element. */
+
+/*#############################################################*/
+
+    /*CSS Pseudo-classes*/
+/*Interactive pseudo-classes apply styles based on user interaction.*/
+    /* :link - Unvisited links */
+a:link{
+    color: blue;
+}
+    /* :visited - Visited links */
+a:visited{
+    color: lightcoral;
+}
+    /* :hover - When mouse is over an element */
+a:hover{
+    font-weight: bold;
+    text-decoration: none;
+}
+    /* :active - When an element is being activated */
+a:active{
+    color: brown;
+}
+/* A CSS pseudo-class is a keyword that can be added to a selector, to define a style for a special state of an element. 
+Pseudo-classes are always denoted by a single colon (:) followed by the pseudo-class name.*/
+
+/*###############################################################*/
+
+    /*CSS Attribute Selectors*/
+img[title]{
+    width: 150px;
+}
+/* The [attribute] selector is used to select elements with the specified attribute.
+   CSS attribute selectors are used to select and style HTML elements with a specific attribute or attribute value, or both. 
+   Attribute selectors are enclosed in square brackets []. */
