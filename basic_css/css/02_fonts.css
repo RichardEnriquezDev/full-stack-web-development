@@ -1,0 +1,97 @@
+    /* The CSS font-family Property */
+/* The CSS font-family property specifies the font for an element. */
+/* The font-family property should hold several font names as a "fallback" system. If the browser does not support the first font, it tries the next font. The font names should be separated with a comma. */
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+}
+
+    /* CSS Font Size */
+/* Setting the text size with pixels (px) gives you full control over the text size. */
+p#sizep{
+    font-size: 25px;
+    color: coral;
+}
+/* The CSS font-size property is used to specify the size of the text/font. */
+/* If you use pixels, the web page may not scale very well on different screen sizes and the users cannot adjust the text size in their browser settings. However, users can still use the zoom tool to resize the entire page. */
+
+/*#############################################################################*/
+
+    /* Set Font Size With Em */
+/* The em unit is relative to the font size of the parent element. So, if the parent element has a font size of 16px, then 2.5em would result in 40px. */
+p#sizem{
+    font-size: 1.2em;
+    color: blueviolet;
+}
+
+/*#############################################################################*/
+
+    /* Font Size with (%) Percentage */
+/* %: This unit is relative to the font size of the parent element */
+
+    /* Comparative */
+/* tag */ /* px */ /* % */ /* em */
+/*-------|--------|-------|--------|
+|- h1 ---|--32px--|-200%--|--2em---|
+|- h2 ---|--24px--|-150%--|-1.5em--|
+|- h3 ---|--18px--|-133%--|-1.125em|
+|- body -|--16px--|-100%--|--1em---|*/
+
+/*#############################################################################*/
+
+    /* CSS Font Weight */
+/* The CSS font-weight property specifies how thick or thin characters in text should be displayed. */
+span#fontsize{
+    font-weight: bold;
+    color: blue;
+}
+
+/*############################################################################*/
+
+    /* CSS Font Style */
+/* The CSS font-style property specifies the font style for a text.. */
+p#fontstyle{
+    font-style: italic;
+    color: brown;
+}
+/* This property can have one of the following values:
+    normal - This is default. Defines normal characters
+    bold - Defines thick characters
+    bolder - Defines thicker characters
+    lighter - Defines lighter characters
+    100-900 - Defines from thin to thick characters. 400 is the same as normal, and 700 is the  same as bold */
+
+/*############################################################################*/
+
+    /* CSS Font Variant */
+/* The CSS font-variant property specifies whether or not a text should be displayed in a small-caps font. */
+p#fontvariant{
+    font-variant: small-caps;
+}
+
+/*#############################################################################*/
+
+    /* CSS Line Height */
+/* Specify the space between lines: */
+p#lhsmall{
+    line-height: 0.8;
+    color: chocolate;
+}
+p#lhbig{
+    line-height: 1.8;
+    color: cornflowerblue;
+}
+
+/*#############################################################################*/
+
+    /* Rules for the CSS Font Shorthand Property */
+p#ShPro{
+    font: italic small-caps bold 25px/1.5 arial;
+    color: blue;
+}
+
+/* 1 - The font-size and font-family values are required. If one of the other values is missing, their default value are used.
+   2 - If defined, font-style, font-variant and font-weight must precede font-size.
+   3 - If defined, line-height must immediately follow font-size, preceded by "/", like this:  15px/30px.
+   4 - font-family must be the last value specified. */
+
+/* Note: source https://www.w3schools.com/css/css_font.asp */
