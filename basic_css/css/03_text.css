@@ -1,0 +1,94 @@
+/*############################################################################*/
+
+/* CSS Text Alignment */
+/* The text-align property is used to set the horizontal alignment of a text. */
+p#textAlingn{
+    text-align: justify;
+}
+/* This property can have one of the following values:
+
+    - left - Aligns the text to the left
+    - right - Aligns the text to the right
+    - center - Centers the text
+    - justify - Stretches the lines so that each line has equal width */
+
+/*############################################################################*/
+
+/* CSS Text Spacing */
+
+p#textSpacing{
+    text-indent: 15px;
+}
+/* CSS has several properties to control text spacing.
+The CSS text-indent property is used to specify the indentation of the first line in a text-block.
+Others value:
+    - text-indent
+    - letter-spacing
+    - line-height
+    - word-spacing
+    - white-space
+ */
+
+/*############################################################################*/
+
+/* CSS Text Transformation */
+
+p#textTransform{
+    text-transform: uppercase;
+}
+/* The CSS text-transform property is used to control the capitalization of text in an element.
+This property can have one of the following values:
+- none - No transformation. Text renders as it is
+- capitalize - Transforms the first character of each word to uppercase
+- uppercase - Transforms all characters to uppercase
+- lowercase - Transforms all characters to lowercase */
+
+/*############################################################################*/
+
+/* CSS Text Decoration */
+
+p#textDecoration{
+    text-decoration: line-through;
+}
+/* The CSS text-decoration-line property sets the type of decoration line added to the text.
+This property can have one or more of the following values:
+- none - Default value. Displays no decoration line
+- underline - The decoration line is displayed under the text
+- overline - The decoration line is displayed over the text
+- line-through - The decoration line is displayed through the text
+
+Tip: You can combine multiple values, like overline and underline to display lines both over and under a text. */
+
+/*############################################################################*/
+
+/* Vertical Alignment */
+
+/* Set the vertical alignment of an image in a text: */
+p#verticalAligne img{
+    width: 250px;
+    vertical-align: middle;
+}
+/* The vertical-align property sets the vertical alignment of an element.
+This property can have one of the following values:
+- baseline - Default value. The element is aligned with the baseline of the parent
+    - length/% - Raises or lower an element by the specified length or percent
+    - sub - The element is aligned with the subscript baseline of the parent
+    - super - The element is aligned with the superscript baseline of the parent
+    - top - The element is aligned with the top of the tallest element on the line
+    - text-top - The element is aligned with the top of the parent element's font
+    - middle - The element is placed in the middle of the parent element
+    - bottom - The element is aligned with the lowest element on the line
+    - text-bottom - The element is aligned with the bottom of the parent element's font */
+/*############################################################################*/
+    
+    /* CSS Letter Spacing and Word Spacing*/
+p#letterSpacing{
+    color: blue;
+    font-size: 1.2em;
+    letter-spacing: 5px;
+    word-spacing: 40px;
+}
+/* The CSS letter-spacing property is used to specify the space between the characters in a text. The CSS word-spacing property is used to specify the space between the words in a text. */
+
+
+/* Source: https://www.w3schools.com/ */
