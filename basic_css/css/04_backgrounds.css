@@ -1,0 +1,16 @@
+/*
+    CSS Backgrounds
+*/
+/* 
+The CSS background properties are used to add background effects for elements.
+    Comment and uncomment to apply the properties. */
+
+ body{
+     /* background-color: aquamarine; */
+     background-image: url(../img/chick.jpg);
+     background-repeat: no-repeat;
+     background-position: center;
+     background-size: 85%;
+     background-attachment: fixed;
+    }
+/* Source: https://www.w3schools.com/css/css_background.asp */

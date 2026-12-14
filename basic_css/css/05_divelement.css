@@ -1,0 +1,48 @@
+/* The <div> Element */
+
+#chart{
+    width: 250px;
+    height: 200px;
+    overflow: scroll;
+    background: lime;
+    padding: 25px;
+    margin-bottom: 50px;
+}
+#charttwo{
+    width: 250px;
+    height: 200px;
+    overflow: scroll;
+    background: brown;
+    padding: 25px;
+    margin-top: 10px;
+}
+/* The <div> element is often used as a container for other HTML elements.
+    By default, the <div> element is a block-level element, meaning that it always start on a new line, and occupies the full width of its container. */
+/* Source: https://www.w3schools.com/html/html_div.asp */
+
+/* The CSS overflow property controls what happens to content that is too big to fit into an area. */
+/* Source: https://www.w3schools.com/css/css_overflow.asp */
+
+/* The CSS margin properties are used to create space around elements, outside of any defined borders. */
+/*
+    For more properties of margin: https://www.w3schools.com/css/css_margin.asp
+*/
+
+    /* CSS Borders */
+#borders{
+    width: 250px;
+    height: 200px;
+    overflow: auto;
+    background: lightblue;
+    /* border-width: 4px;
+    border-style: solid;
+    border-color: bisque; */
+    border: solid 4px bisque; /* Use shorthand */
+    padding: 10px 25px 10px 25px; /* Use the padding shorthand property */
+}
+/* Source: https://www.w3schools.com/css/css_border.asp */
+
+/* The CSS padding properties are used to generate space around an element's content, inside of any defined borders. */
+/*
+    More properties of padding: https://www.w3schools.com/css/css_padding.asp
+*/
