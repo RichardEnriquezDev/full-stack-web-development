@@ -29,5 +29,36 @@
                 %	  |  Modulus (Division Remainder)
                 ++	  |   Increment
                 --	  |   Decrement
-        -------------------------------------------------- */     
+        -------------------------------------------------- */ 
+    /*#########################################################*/    
+    
+    /* JavaScript Assignment Operators
+    
+    Assignment operators assign values to JavaScript variables.
+    Given that x = 10 and y = 5, the table below explains the assignment operators:
+    
+    --------------------------------------------------
+    Operator  | Example	 |   Same As  | Result
+    --------------------------------------------------
+    =	  |  x = y	 |  x = y	  |  x = 5
+    +=	  |  x += y	 |  x = x + y |  x = 15
+    -=	  |  x -= y	 |  x = x - y |  x = 5
+    *=	  |  x *= y	 |  x = x * y |  x = 50
+    **=	  |  x **= y | x = x ** y |  x = 100000
+    /=	  |  x /= y	 |  x = x / y |  x = 2
+    %=	  |  x %= y	 |  x = x % y |  x = 0 
+    --------------------------------------------------*/    
+    /*#########################################################*/    
+    
+    /* Logical Assignment Operators
+    
+    --------------------------------------------
+    Operator |       Example	    |  Result
+    --------------------------------------------
+      &&=	 |  x = true; x &&= 10	|  x = 10
+      ||=	 |  x = false; x ||= 10	|  x = 10
+      ??=	 |  x = null; x ??= 10	|  x = 10     
+    --------------------------------------------*/
+    /*#########################################################*/        
+    /*  */    
     /* Source: https://www.w3schools.com/js/js_operators.asp */
