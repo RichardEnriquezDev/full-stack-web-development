@@ -1,0 +1,14 @@
+    /* CSS Styling Lists */
+
+ul{
+    font-size: 22px;
+    border: 1px solid blueviolet;
+    list-style-type: circle;
+}
+/* CSS has the following properties for styling HTML lists:
+    - list-style-type - Specifies the type of list-item marker
+    - list-style-image - Specifies an image as the list-item marker
+    - list-style-position - Specifies the position of the list-item markers
+    - list-style - A shorthand property */
+
+/* Source: https://www.w3schools.com/css/css_list.asp */

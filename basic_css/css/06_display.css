@@ -1,0 +1,37 @@
+/*
+    The CSS display Property
+*/
+/* The display property is an important CSS property for controlling layout. It specifies whether an HTML element is treated as a block or an inline element. */
+    
+    /* Display inline */
+div#one{
+    width: 200px;
+    height: 200px;
+    background: aquamarine;
+    display: inline;
+}
+
+    /* Display inline-block */
+div#two{
+    width: 200px;
+    height: 200px;
+    background: bisque;
+    display: inline-block;
+}
+    /* Span inline */
+span{
+    color: blue;
+    font-weight: bold;
+}
+
+/* Span block */
+span#span{
+    color: blue;
+    font-weight: bold;
+    display: block;
+}
+/* When using display: none; the element is completely hidden from the document flow and does not take up any space. */
+/* You can also use visibility:hidden; to hide an element.
+    However, with this property, the element will be hidden, but it will still take up the same space as if it was visible: */
+
+/* Source: https://www.w3schools.com/css/css_display.asp */
