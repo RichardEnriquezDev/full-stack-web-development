@@ -1,0 +1,33 @@
+/* The CSS z-index Property */
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+}
+div{
+    width: 200px;
+    height: 200px;
+    padding: 20px;
+    position: absolute;
+}
+#div1{
+    background: #ff0000;
+    top: 100;
+    left: 0;
+    z-index: 10;
+}
+#div2{
+    background: #bb0000;
+    top: 150px;
+    left: 50px;
+    z-index: 20;
+}
+#div3{
+    background: #880000;
+    top: 200px;
+    left: 100px;
+    z-index: 30;
+}
+/* The z-index property specifies the stack order of positioned elements.
+   The stack order defines which element should be placed in front or behind other elements.
+   When elements are positioned, they can overlap other elements. */
+/* Source:https://www.w3schools.com/css/css_z-index.asp */

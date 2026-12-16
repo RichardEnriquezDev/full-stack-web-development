@@ -1,0 +1,37 @@
+/* The CSS float Property */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+h1{
+    text-align: center;
+}
+#principal{
+    width: 800px;
+    padding: 20px;
+    border: 2px dashed #cc0000;
+    margin: 20px auto;
+    color: #777777;
+}
+img{
+    width: 50%;
+    height: auto;
+    margin: 0 20px 10px 0;
+    float: left;
+}
+p{
+    line-height: 1.5;
+    margin: 0 0 10px 0;
+}
+/*
+    The float property specifies how an element should float within its container.
+
+It places an element on the left or right side of its container, allowing text and inline elements to wrap around it.
+The float property can have one of the following values:
+    - left - The element floats to the left of its container
+    - right - The element floats to the right of its container
+    - none - Default. The element does not float and is displayed just where it occurs in the text
+    - inherit - The element inherits the float value of its parent
+Tip: The float property is often used to wrap text around images!
+*/
+/* Source: https://www.w3schools.com/css/css_float.asp */
