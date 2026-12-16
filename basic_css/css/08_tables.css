@@ -1,0 +1,21 @@
+/* CSS Tables */
+/* The CSS border property is used to specify the width, style, and color of table borders. */
+
+table{
+    width: 500px;
+    height: 500px;
+    empty-cells: hide;
+    border-spacing: 15px 30px;
+    border-collapse: collapse;
+}
+
+/* The empty-cells property sets whether or not to display borders on empty cells in a table.
+    Note: This property has no effect if border-collapse is "collapse". */
+
+td{
+    border: 1px solid #ab2a3e;
+    text-align: center;
+    font-size: 28px;
+}
+
+/* Source: https://www.w3schools.com/css/css_table.asp */

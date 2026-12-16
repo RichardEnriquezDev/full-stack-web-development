@@ -1,0 +1,44 @@
+/* CSS The position Property */
+h1{
+    text-align: center;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    padding-bottom: 800px;
+}
+#father{
+    width: 700px;
+    height: 500px;
+    border: 4px solid #ab2a3e;
+    margin: 20px auto;
+    padding: 20px;
+    position: relative;
+}
+#son{
+    text-align: center;
+    padding: 50px;
+    background: lightgreen;
+    font-size: 2em;
+    position: absolute;
+    top: 400px;
+    left: 100px;
+}
+#fixed{
+    text-align: center;
+    padding: 50px;
+    background: #ab2a3e;
+    font-size: 2em;
+    position: fixed;
+    top: 50px;
+    right: 50px;
+ }
+/* The position property specifies the positioning type for an element.
+
+This property can have one of the following values:
+    - static - This is default. Element is positioned according to the normal document flow
+    - relative - Element is positioned relative to its normal position in the document flow
+    - fixed - Element is positioned relative to the viewport
+    - absolute - Element is positioned relative to the nearest positioned ancestor
+    - sticky - Element toggles between a relative and fixed position, depending on the scroll position */
+
+/* Source: https://www.w3schools.com/css/css_position.asp */
