@@ -2,4 +2,39 @@
     margin: 0;
     padding: 0;
 }
-body{ background: url(../img/fondo.jpg);}
+
+body{ 
+    background: url(../img/fondo.jpg) no-repeat top center;
+    font-family: Arial, Helvetica, sans-serif;
+    background-size: 100%;
+}
+
+#content{
+    width: 960px;
+    margin: 0 auto;
+    border: 1px solid;
+}
+
+#redes{
+    position: fixed;
+}
+
+#header{
+    position: relative;
+    padding-top: 20px;
+}
+
+#logo{
+    width: 21%;
+    float: left;
+    color: #fff;
+    font-size: 34px;
+    background: url(../img/icons8-nube-24.png) no-repeat left center; 
+    /* Image source:  https://iconos8.es/ */
+    padding-left: 4%;
+}
+
+#menu{
+    width: 75%;
+    float: right;
+}
